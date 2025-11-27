@@ -1,0 +1,28 @@
+{
+  "PositionDescribe": "Mô Tả Công Việc",
+  "exclusiveBenefits": "Quyền lợi độc quyền",
+  "jobBenefits": "Phúc lợi",
+  "workAddress": "Địa chỉ làm việc",
+  "AboutCompany": "Về Công Ty",
+  "CompanyAbbreviation": "Tên thương hiệu",
+  "CompanyName": "Tên đăng ký kinh doanh",
+  "Industry": "Ngành nghề",
+  "CompanySize": "Quy mô công ty",
+  "CompanyAddress": "Địa chỉ công ty",
+  "SimilarPosition": "Mô Tả Công Việc tương tự",
+  "SeeMore": "Xem thêm",
+
+  "safetyReminderTitle": "BOSSVN Nhắc Nhở An Toàn",
+  "safetyReminder": "Người sử dụng lao động và nhà tuyển dụng bị nghiêm cấm thực hiện các hành vi xâm hại đến quyền lợi hợp pháp của ứng viên. Nếu phát hiện vi phạm nêu trên, vui lòng ",
+  "safetyReminderEnd": " lập tức.",
+  "reportNow": "báo cáo ngay",
+  "banChatTip": "Hạn chế Liên lạc - Tài khoản của bạn đã tạm thời bị hạn chế không được chủ động liên lạc đến giờ Việt Nam (UTC-7) {{date}} do nhận được nhiều khiếu nại. Để kháng nghị, vui lòng nhấp vào {{appeal}}.",
+  "appeal": "Tố cáo",
+  "confirm": "Xác nhận",
+  "tips": "Hướng dẫn",
+  "phone": "Điện thoại",
+  "pageJobTitle": "Tìm việc làm tốt nhất trên nền tảng tuyển dụng online",
+
+  "source": "Nguồn",
+  "link": "Liên kết"
+}

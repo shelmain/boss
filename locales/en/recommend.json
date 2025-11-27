@@ -1,0 +1,30 @@
+{
+  "RecommendPosition": "Jobs Recommendation",
+  "pageRecommendTitle": "Suggest the best job that suits you",
+
+  "addJobExpectation": "Add job preference",
+  "updateJobExpectation": "Update job preference",
+  "wantJob": "What kind of job are you looking for?",
+  "wantJobTip": "Get instant job recommendations that best match your preferences",
+  "wantJobSubmit": "Add job preference",
+  "loginTip": "Login reminder",
+  "loginTipContent": "More accurate job matching, chat online anytime",
+  "loginTipBtn": "Log in now",
+
+  "wantJobTitle": "What kind of job are you looking for?",
+  "wantJobTitleTip": "Get instant job recommendations that best match your preferences",
+
+  "yourIdentity": "Your identity",
+  "worker": "Working professional",
+  "student": "Student",
+  "yourIdentityTip": "Please select your identity",
+  "yourIdealCity": "Your ideal city of work is",
+  "yourIdealCityTip": "Please select a work city",
+  "yourExpectedPosition": "Your preferred position is",
+  "yourExpectedPositionTip": "Please select preferred position",
+  "yourExpectedSalary": "Your expected salary is",
+  "yourExpectedSalaryTip": "Please select your expected salary",
+  "clearJobExpectation": "Clear entered preferences",
+  "warmPrompt": "Reminder",
+  "clearJobExpectationTip": "Are you sure you want to clear your job preferences?"
+}

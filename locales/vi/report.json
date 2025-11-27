@@ -1,0 +1,15 @@
+{
+  "selectReportType": "Vui lòng chọn loại báo cáo",
+  "reportSucceed": "Báo cáo thành công",
+  "reportFailed": "Báo cáo không thành công",
+  "deleteSucceed": "Đã xóa thành công",
+  "editSucceed": "Chỉnh sửa thành công",
+  "addSucceed": "Đã thêm vào",
+  "deleteFailed": "Xóa thất bại",
+  "editFailed": "Chỉnh sửa thất bại",
+  "addFailed": "Thêm vào thất bại",
+  "pleaseInputReportContent": "Vui lòng nhập nội dung báo cáo",
+  "otherIllegalTip": "Vui lòng mô tả vi phạm cụ thể",
+  "Cancel": "Hủy",
+  "Confirm": "Xác nhận"
+}

@@ -1,0 +1,30 @@
+{
+  "RecommendPosition": "Việc làm phù hợp",
+  "pageRecommendTitle": "Gợi ý việc làm tốt nhất phù hợp với bạn",
+
+  "addJobExpectation": "Thêm mong muốn việc làm",
+  "updateJobExpectation": "Cập nhật mong muốn việc làm",
+  "wantJob": "Bạn đang tìm công việc gì?",
+  "wantJobTip": "Nhận ngay những đề xuất phù hợp nhất với vị trí bạn tìm",
+  "wantJobSubmit": "Thêm mong muốn việc làm",
+  "loginTip": "Nhắc nhở đăng nhập",
+  "loginTipContent": "Gợi ý việc làm chính xác hơn, trò chuyện trực tuyến mọi lúc",
+  "loginTipBtn": "Đăng nhập ngay",
+
+  "wantJobTitle": "Bạn đang tìm công việc gì?",
+  "wantJobTitleTip": "Nhận ngay những đề xuất phù hợp nhất với vị trí bạn tìm",
+
+  "yourIdentity": "Vai trò của bạn",
+  "worker": "Người đi làm",
+  "student": "Sinh viên",
+  "yourIdentityTip": "Vui lòng chọn vai trò của bạn",
+  "yourIdealCity": "Thành phố bạn muốn làm việc là",
+  "yourIdealCityTip": "Vui lòng chọn thành phố làm việc",
+  "yourExpectedPosition": "Vị trí bạn mong muốn là",
+  "yourExpectedPositionTip": "Vui lòng chọn vị trí mong muốn",
+  "yourExpectedSalary": "Mức lương mong muốn của bạn là",
+  "yourExpectedSalaryTip": "Vui lòng chọn mức lương mong muốn",
+  "clearJobExpectation": "Xoá các thông tin đã nhập",
+  "warmPrompt": "Nhắc nhở",
+  "clearJobExpectationTip": "Bạn có chắc muốn xóa các mong muốn việc làm đã điền không?"
+}

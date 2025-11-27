@@ -1,0 +1,28 @@
+{
+  "PositionDescribe": "Position Description",
+  "exclusiveBenefits": "Exclusive Benefits",
+  "jobBenefits": "Benefits",
+  "workAddress": "Work Address",
+  "AboutCompany": "About Company",
+  "CompanyAbbreviation": "Brand name",
+  "CompanyName": "Legal company name",
+  "Industry": "Industry",
+  "CompanySize": "Company size",
+  "CompanyAddress": "Company address",
+  "SimilarPosition": "Similar jobs",
+  "SeeMore": "View More",
+
+  "safetyReminderTitle": "BOSSVN Safety reminder",
+  "safetyReminder": "Employers and recruiters are strictly prohibited from engaging in any activities that infringe upon job seekers’ lawful rights. If you encounter such conduct, please ",
+  "safetyReminderEnd": " it immediately.",
+  "reportNow": "report",
+  "banChatTip": "Communication Restrictions - Your account has been temporarily restricted from initiating communications until Vietnam Time (UTC-7) {{date}} due to multiple complaints. For appeals, click ",
+  "appeal": "appeal",
+  "confirm": "Confirm",
+  "tips": "Tips",
+  "phone": "Phone",
+  "pageJobTitle": "Find the best jobs on online recruitment platforms",
+
+  "source": "Source",
+  "link": "Link"
+}

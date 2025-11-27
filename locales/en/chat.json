@@ -1,0 +1,9 @@
+{
+  "blockedTip": "Message failed to send. You or the other party has set restrictions, unable to deliver.",
+  "acceptInterview": "Accept",
+  "interviewRefused": "Rejected",
+  "interviewCancel": "Canceled",
+  "interviewAccepted": "Accepted",
+  "acceptedOfferSuccess": "Accepted the job offer",
+  "acceptOffer": "Accept offer"
+}

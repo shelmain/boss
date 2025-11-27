@@ -1,0 +1,15 @@
+{
+  "selectReportType": "请选择举报类型",
+  "reportSucceed": "举报成功",
+  "reportFailed": "举报失败",
+  "deleteSucceed": "删除成功",
+  "editSucceed": "编辑成功",
+  "addSucceed": "新增成功",
+  "deleteFailed": "删除失败",
+  "editFailed": "编辑失败",
+  "addFailed": "新增失败",
+  "pleaseInputReportContent": "请输入举报内容",
+  "otherIllegalTip": "请描述具体的违规行为",
+  "Confirm": "确定",
+  "Cancel": "取消"
+}

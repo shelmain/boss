@@ -1,0 +1,9 @@
+{
+    "blockedTip": "消息发送失败，您或对方已设置限制，无法传递消息。",
+    "acceptInterview": "接受面试",
+    "interviewRefused": "已拒绝",
+    "interviewCancel": "已取消",
+    "interviewAccepted": "已接受",
+    "acceptedOfferSuccess": "已接受录用邀请",
+    "acceptOffer": "接受邀请"
+}

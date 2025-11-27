@@ -1,0 +1,28 @@
+{
+  "PositionDescribe": "职位描述",
+  "exclusiveBenefits": "岗位福利",
+  "jobBenefits": "公司福利",
+  "workAddress": "工作地址",
+  "AboutCompany": "关于公司",
+  "CompanyAbbreviation": "品牌名称",
+  "CompanyName": "公司名称",
+  "Industry": "所属行业",
+  "CompanySize": "公司规模",
+  "CompanyAddress": "公司地址",
+  "SimilarPosition": "相似职位",
+  "SeeMore": "查看更多",
+
+  "safetyReminderTitle": "BOSSVN安全提醒",
+  "safetyReminder": "严禁用人单位和招聘者用户做出任何损坏求职者的合法权益的违规行为。您一旦发现此类行为，请 ",
+  "safetyReminderEnd": "",
+  "reportNow": "立即举报",
+  "banChatTip": "通信限制 - 由于收到多次投诉，您的账号被临时限制主动发起沟通，限制期至越南时间(UTC-7) {{date}}。如需申诉，请点击",
+  "appeal": "申诉",
+  "confirm": "确定",
+  "tips": "提示",
+  "phone": "电话",
+  "pageJobTitle": "寻找在线招聘平台上的最佳工作",
+
+  "source": "来源",
+  "link": "链接"
+}

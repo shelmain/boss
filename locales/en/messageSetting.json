@@ -1,0 +1,9 @@
+{
+  "messageSetting": "Set greeting",
+  "helloTips": "Greeting",
+  "notification": "Notifications & Reminders",
+  "custom": "Custom",
+  "recommend": "Suggested",
+  "recommendTips": "Used at chat start",
+  "editHelloTips": "Edit greeting"
+}

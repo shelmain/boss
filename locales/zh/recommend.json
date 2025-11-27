@@ -1,0 +1,30 @@
+{
+  "RecommendPosition": "推荐职位",
+  "pageRecommendTitle": "推荐最适合您的工作",
+
+  "addJobExpectation": "添加求职期望",
+  "updateJobExpectation": "更新求职期望",
+  "wantJob": "想要什么工作",
+  "wantJobTip": "添加后将推荐出准确职位",
+  "wantJobSubmit": "添加求职意向",
+  "loginTip": "登录提醒",
+  "loginTipContent": "职位匹配更精准，在线沟通随时聊",
+  "loginTipBtn": "立即登录",
+
+  "wantJobTitle": "你想找什么样的工作?",
+  "wantJobTitleTip": "需要你提供关键信息，用于为你推荐岗位",
+
+  "yourIdentity": "你的身份",
+  "worker": "职场人",
+  "student": "学生",
+  "yourIdentityTip": "请选择你的身份",
+  "yourIdealCity": "你理想的工作城市是",
+  "yourIdealCityTip": "请选择工作城市",
+  "yourExpectedPosition": "你的期望职位是",
+  "yourExpectedPositionTip": "请选择期望职位",
+  "yourExpectedSalary": "你的期望月薪是",
+  "yourExpectedSalaryTip": "请选择期望月薪",
+  "clearJobExpectation": "清除所填期望",
+  "warmPrompt": "温馨提示",
+  "clearJobExpectationTip": "请确定是否清除已设置的求职期望？"
+}

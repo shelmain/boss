@@ -1,0 +1,15 @@
+{
+  "selectReportType": "Please select the report type",
+  "reportSucceed": "Report success",
+  "reportFailed": "Report failed",
+  "deleteSucceed": "Deleted Successfully",
+  "editSucceed": "Edited Successfully",
+  "addSucceed": "Added",
+  "deleteFailed": "Deletion Failed",
+  "editFailed": "Editing Failed",
+  "addFailed": "Adding Failed",
+  "pleaseInputReportContent": "Please enter the report content",
+  "otherIllegalTip": "Please describe the specific violation",
+  "Confirm": "Confirm",
+  "Cancel": "Cancel"
+}
